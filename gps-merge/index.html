@@ -89,25 +89,25 @@
 
     /* ── Drop zone ── */
     .dropzone {
-      border: 2px dashed #535353;
+      border: 2px dashed #111;
       border-radius: 16px;
-      padding: 24px 16px 20px;
+      padding: 28px 20px 24px;
       text-align: center;
       cursor: pointer;
       transition: border-color 0.2s, background 0.2s;
-      background: rgba(254,254,254,0.9);
+      background: rgba(0,141,254,0.95);
       margin-bottom: 14px;
       flex-shrink: 0;
       position: relative; z-index: 1;
     }
     .dropzone:hover, .dropzone.over {
-      border-color: #333;
-      background: rgba(240,240,240,0.95);
+      border-color: #000;
+      background: rgba(0,120,230,0.95);
     }
     .dropzone svg { margin-bottom: 8px; }
-    .dropzone p { font-size: 13.5px; color: var(--text-muted); line-height: 1.55; }
-    .dropzone p strong { color: var(--forest); font-weight: 600; }
-    .dropzone small { font-size: 11px; color: #8aad98; }
+    .dropzone p { font-size: 13.5px; color: #fff; line-height: 1.55; }
+    .dropzone p strong { color: #fff; font-weight: 600; }
+    .dropzone small { font-size: 11px; color: rgba(255,255,255,0.85); }
     #fileInput { display: none; }
 
     /* ── File list ── */
@@ -325,9 +325,9 @@
   <!-- Dropzone -->
   <div class="dropzone" id="dropzone">
     <svg width="38" height="38" viewBox="0 0 38 38" fill="none">
-      <circle cx="19" cy="19" r="17.5" stroke="var(--sage)" stroke-width="1.5" stroke-dasharray="3.5 2.5"/>
-      <path d="M19 26 L19 13" stroke="var(--sage)" stroke-width="2.2" stroke-linecap="round"/>
-      <path d="M13.5 18 L19 12.5 L24.5 18" stroke="var(--sage)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="19" cy="19" r="17.5" stroke="white" stroke-width="1.5" stroke-dasharray="3.5 2.5"/>
+      <path d="M19 26 L19 13" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M13.5 18 L19 12.5 L24.5 18" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
     </svg>
     <p><strong>Drop GPX files here</strong></p>
     <p>or <strong>click to browse</strong></p>
